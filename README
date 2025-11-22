@@ -1,0 +1,36 @@
+# Spotify Billboard Yearly Hits Playlist Generator Using (BeautifulSoup, Spotify OAuth authentication)
+
+This project automatically creates a Spotify playlist containing the Billboard Hot 100 songs for any given date (year/month/day).  
+
+Just enter a date like:  
+1985-06-12
+
+
+
+## and the script will:
+
+1. Scrape Billboard Hot 100 songs from that date  
+2. Search each song on Spotify  
+3. Create a private playlist in your Spotify account  
+4. Add all matched songs into the playlist  
+
+---
+
+## Features
+
+- Web scraping with **BeautifulSoup**
+- Spotify OAuth authentication
+- Automatic playlist creation
+- Filtering and cleaning scraped song data
+- Error handling for missing tracks
+- Clean project structure with `.env` support
+
+---
+
+##  Tech Stack
+
+- Python 3.x  
+- BeautifulSoup (Web Scraping)  
+- Spotify API (spotipy)  
+- OAuth 2.0  
+- Requests  
